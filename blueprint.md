@@ -1,48 +1,26 @@
-# Project Blueprint
+# Blueprint: ESI PARA TODOS
 
-## Overview
+## Descripción General
 
-A modern, visually appealing, and interactive multi-page application. This application will serve as a starting point for more complex web projects, demonstrating best practices in modern web development.
+Este proyecto es un sitio web informativo sobre Educación Sexual Integral (ESI). El objetivo es brindar información clara y accesible sobre qué es la ESI, por qué es importante, cómo ayudar a promoverla y qué métodos anticonceptivos existen.
 
-## Style, Design, and Features
+## Estructura del Proyecto
 
-### Initial Version (v1.0)
+El sitio está compuesto por cuatro páginas HTML:
 
-*   **Structure:** A single HTML page (`index.html`) with a header, main content, and footer.
-*   **Styling:** A modern and clean design using `style.css`.
-    *   Responsive layout using Flexbox.
-    *   CSS variables for easy theming.
-    *   Visually balanced layout with clean spacing.
-*   **Interactivity:** A simple "Hello World" style Web Component using `main.js` to demonstrate modern JavaScript and component-based architecture.
+*   `index.html`: La página de inicio.
+*   `page2.html`: "Conoce más", con información sobre qué es la ESI y su importancia.
+*   `page3.html`: "Cómo ayudar", con consejos para promover la ESI.
+*   `page4.html`: "Métodos anticonceptivos", con información sobre métodos para hombres y mujeres.
 
-### Version 1.1
+Todas las páginas están enlazadas entre sí a través de un menú de navegación en el encabezado.
 
-*   **Structure:** Added three new pages: `page2.html`, `page3.html`, and `page4.html`.
-*   **Navigation:** Added a navigation bar to `index.html` to link to the other pages.
+## Diseño y Estilos
 
-### Version 1.2
+El diseño del sitio es sencillo y limpio, con un fondo de color rosa claro (`#F0CFCF`) y texto en negro. Los títulos principales son de color rojo (`#971212` y `#BE1F22`). La fuente utilizada en todo el sitio es Verdana, Geneva, Tahoma, sans-serif.
 
-*   **Styling:** Changed the background color to pink.
+## Plan de Acción
 
-### Version 1.3
-
-*   **Styling:** Updated the color palette:
-    *   Background changed to a pastel pink.
-    *   Header and footer background changed to white with pastel pink text.
-    *   Main content text changed to white.
-
-### Version 1.4
-
-*   **Styling:** Removed the distinct background for the header and footer to make them blend with the body. All text is now white for contrast.
-
-## Current Plan
-
-**Request:** "lo blanco noooooooooooooo" (The white noooooooooooooo)
-
-**Plan:**
-
-1.  **Update `blueprint.md`:** Document the removal of the white background from the header and footer.
-2.  **Update `style.css`:**
-    *   Remove the `background-color` from the `header` and `footer`.
-    *   Set the default `color` for the `body` to white.
-    *   Ensure the navigation links are also white.
+1.  **Analizar el problema:** Investigar el error que el usuario está experimentando al navegar entre las páginas.
+2.  **Revisar el código:** Examinar los archivos HTML y CSS en busca de posibles errores.
+3.  **Proponer una solución:** Una vez que se identifique el problema, proponer una solución al usuario.

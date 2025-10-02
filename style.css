@@ -10,7 +10,7 @@ body{
 
 p{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    FONT-SIZE : 80PX
+    FONT-SIZE : 20PX
 
 }
 
@@ -85,6 +85,10 @@ h1{
 
     h2{
         color:#BE1F22;
-        font-size: 30px;
+        font-size: 50px;
         font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    li{
+      FONT-SIZE : 20PX
     }
